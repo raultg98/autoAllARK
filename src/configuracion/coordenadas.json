@@ -1,0 +1,19 @@
+{
+    "primerItem" : { "x": 216, "y": 276},
+    "buscadorInventario" : { "x": 280, "y": 194},
+    "cerrarInventario" : { "x": 1799, "y": 66},
+    "cambiarNombreNoCastrado" : { "x": 1153, "y": 609},
+    "cambiarNombreCastrado" : { "x": 1153, "y": 578},
+    "cambiarNombreForm" : { "x": 938, "y": 495},
+    "aceptarCambioNombre" : { "x": 841, "y": 760},
+    "nivelesVida" : { "x": 1131, "y": 507},
+    "nivelesStam" : { "x": 1131, "y": 541},
+    "nivelesOxigeno" : { "x": 1131, "y": 576},
+    "nivelesFood" : { "x": 1131, "y": 614},
+    "nivelesWeight" : { "x": 1131, "y": 644},
+    "nivelesDamage" : { "x": 1131, "y": 670},
+
+    "inventarioAjustesMenu7": { "x": 752, "y": 582},
+    "inventarioAjustesMenu8": { "x": 801, "y": 695},
+    "inventarioAjustesMenu10": { "x": 847, "y": 703}
+}

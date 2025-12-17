@@ -1,0 +1,128 @@
+{
+    "Achatina": { "menu": 7, "oxi": false},
+    "Allosaurus": { "menu": 6, "oxi": true},
+    "Andrewsarchus": { "menu": 0, "oxi": true},
+    "Ankylosaurus": { "menu": 7, "oxi": true},
+    "Araneo": { "menu": 0, "oxi": true},
+    "Argentavis": { "menu": 7, "oxi": true},
+    "Arthropluera": { "menu": 7, "oxi": false},
+    "Astrodelphis": { "menu": 0, "oxi": true},
+
+    "Basilisk": { "menu": 8, "oxi": false},
+    "Basilosaurus": { "menu": 7, "oxi": false},
+    "Beelzebufo": { "menu": 7, "oxi": false},
+    "Brontosaurus": { "menu": 0, "oxi": true},
+
+    "Carnotaurus": { "menu": 7, "oxi": true},
+    "Castoroides": { "menu": 0, "oxi": true},
+    "Chalicotherium": { "menu": 0, "oxi": true}, 
+    "Crystal Wyvern": { "menu": 0, "oxi": true}, 
+
+    "Daeodon": { "menu": 8, "oxi": true},
+    "Deinonychus": { "menu": 0, "oxi": true},
+    "Dilophosaur": { "menu": 6, "oxi": true},
+    "Dimetrodon": { "menu": 6, "oxi": false},
+    "Dimorphodon": { "menu": 7, "oxi": true},
+    "Diplocaulus": { "menu": 0, "oxi": true},
+    "Diplodocus": { "menu": 8, "oxi": true, "mele": false},
+    "Dire Bear": { "menu": 7, "oxi": true},
+    "Direwolf": { "menu": 0, "oxi": true},
+    "Dodo": { "menu": 7, "oxi": true},
+    "Doedicurus": { "menu": 7, "oxi": true},
+    "Dung Beetle": { "menu": 0, "oxi": true},
+
+    "Electrophorus": { "menu": 0, "oxi": true},
+    "Equus": { "menu": 0, "oxi": true},
+    "Eurypterid": { "menu": 0, "oxi": true},
+
+    "Featherlight": { "menu": 0, "oxi": true},
+    "Fenrir": { "menu": 0, "oxi": true},
+    "Ferox": { "menu": 0, "oxi": true},
+
+    "Gallimimus": { "menu": 0, "oxi": true},
+    "Giganoto": { "menu": 7, "oxi": true},
+    "Gigantopithecus": { "menu": 0, "oxi": true},
+    "Glowbug": { "menu": 0, "oxi": true},
+    "Griffin": { "menu": 0, "oxi": true},
+
+    "Hesperornis": { "menu": 0, "oxi": true},
+    "Hyaenodon": { "menu": 0, "oxi": true},
+
+    "Ichthyornis": { "menu": 0, "oxi": true},
+    "Ichthyosaurus": { "menu": 0, "oxi": true},
+    "Iguanodon": { "menu": 8, "oxi": true},
+
+    "Jerboa": { "menu": 0, "oxi": true},
+
+    "Kaprosuchus": { "menu": 7, "oxi": false},
+    "Kentrosaurus": { "menu": 0, "oxi": true},
+
+    "Liopleurodon": { "menu": 0, "oxi": true},
+    "Lymantria": { "menu": 0, "oxi": true},
+
+    "Manta": { "menu": 0, "oxi": true},
+    "Mantis": { "menu": 7, "oxi": true},
+    "Megalania": { "menu": 7, "oxi": true},
+    "Megaloceros": { "menu": 0, "oxi": true},
+    "Megalodon": { "menu": 7, "oxi": false},
+    "Megalosaurus": { "menu": 10, "oxi": true},
+    "Meganeura": { "menu": 0, "oxi": true},
+    "Megatherium": { "menu": 8, "oxi": true},
+    "Mesopithecus": { "menu": 0, "oxi": true},
+    "Microraptor": { "menu": 7, "oxi": true},
+    "Mosasaurus": { "menu": 0, "oxi": true},
+
+    "Nameless": { "menu": 0, "oxi": true},
+    "Noglin": { "menu": 0, "oxi": true},
+
+    "Onyc": { "menu": 0, "oxi": true},
+    "Otter": { "menu": 7, "oxi": true},
+    "Oviraptor": { "menu": 7, "oxi": true},
+    "Ovis": { "menu": 7, "oxi": true},
+
+    "Pachycephalosaurus": { "menu": 0, "oxi": true},
+    "Pachyrhinosaurus": { "menu": 7, "oxi": true},
+    "Paraceratherium": { "menu": 7, "oxi": true},
+    "Parasaur": { "menu": 8, "oxi": true},
+    "Pegomastax": { "menu": 0, "oxi": true},
+    "Pelagornis": { "menu": 0, "oxi": true},
+    "Phiomia": { "menu": 7, "oxi": true},
+    "Piranha": { "menu": 0, "oxi": true},
+    "Plesiosaur": { "menu": 0, "oxi": true},
+    "Procoptodon": { "menu": 9, "oxi": true},
+    "Pteranodon": { "menu": 7, "oxi": true},
+    "Pulmonoscorpius": { "menu": 0, "oxi": true},
+
+    "Quetzal": { "menu": 0, "oxi": true},
+
+    "Raptor": { "menu": 0, "oxi": true},
+    "Ravager": { "menu": 0, "oxi": true},
+    "Rex": { "menu": 8, "oxi": true},
+    "Rock Elemental": { "menu": 0, "oxi": true},
+
+    "Sabertooth": { "menu": 0, "oxi": true},
+    "Sarco": { "menu": 0, "oxi": true},
+    "Shinehorn": { "menu": 0, "oxi": true},
+    "Sinomacrops": { "menu": 0, "oxi": true},
+    "Snow Owl": { "menu": 0, "oxi": true},
+    "Spino": { "menu": 7, "oxi": true},
+    "Stegosaurus": { "menu": 7, "oxi": true},
+
+    "Tapejara": { "menu": 8, "oxi": true},
+    "Terror Bird": { "menu": 7, "oxi": true},
+    "Therizinosaurus": { "menu": 8, "oxi": true},
+    "Thorny Dragon": { "menu": 0, "oxi": true},
+    "Thylacoleo": { "menu": 0, "oxi": true},
+    "Titanoboa": { "menu": 0, "oxi": true},
+    "Triceratops": { "menu": 7, "oxi": true},
+    "Troodon": { "menu": 8, "oxi": true},
+    "Tusoteuthis": { "menu": 0, "oxi": true},
+
+    "Velonasaur": { "menu": 0, "oxi": true},
+    "Vulture": { "menu": 0, "oxi": true},
+
+    "Woolly Rhino": { "menu": 0, "oxi": true},
+    "Wyvern": { "menu": 0, "oxi": true},
+
+    "Yutyrannus": { "menu": 0, "oxi": true}
+}
