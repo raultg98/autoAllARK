@@ -1,0 +1,97 @@
+[
+    { "nombre" :"Achatina", "menu": 7, "oxi": false },
+    { "nombre" :"Allosaurus", "menu": 6, "oxi": true },
+    { "nombre" :"Ankylosaurus", "menu": 7, "oxi": true },
+    { "nombre" :"Argentavis", "menu": 7, "oxi": true },
+    { "nombre" :"Arthropluera", "menu": 7, "oxi": false },
+
+    { "nombre" :"Basilisk", "menu": 8, "oxi": false },
+    { "nombre" :"Basilosaurus", "menu": 7, "oxi": false },
+    { "nombre" :"Beelzebufo", "menu": 7, "oxi": false },
+    { "nombre" :"Brontosaurus", "menu": 0, "oxi": true },
+
+    { "nombre" :"Carnotaurus", "menu": 7, "oxi": true },
+    { "nombre" :"Castoroides", "menu": 0, "oxi": true },
+    { "nombre" :"Chalicotherium", "menu": 0, "oxi": true },
+
+    { "nombre" :"Daeodon", "menu": 8, "oxi": true },
+    { "nombre" :"Dilophosaur", "menu": 6, "oxi": true },
+    { "nombre" :"Dimetrodon", "menu": 6, "oxi": false },
+    { "nombre" :"Dimorphodon", "menu": 7, "oxi": true },
+    { "nombre" :"Diplodocus", "menu": 8, "oxi": true },
+    { "nombre" :"Dire Bear", "menu": 7, "oxi": true },
+    { "nombre" :"Direwolf", "menu": 0, "oxi": true },
+    { "nombre" :"dodo", "menu": 7, "oxi": true },
+    { "nombre" :"Doedicurus", "menu": 7, "oxi": true },
+    { "nombre" :"Dung Beetle", "menu": 0, "oxi": true },
+
+    { "nombre" :"Featherlight", "menu": 0, "oxi": false },
+
+    { "nombre" :"Gallimimus", "menu": 0, "oxi": true },
+    { "nombre" :"Giganoto", "menu": 7, "oxi": true },
+    { "nombre" :"Gigantopithecus", "menu": 0, "oxi": true },
+    { "nombre" :"Glowbug", "menu": 0, "oxi": true },
+    { "nombre" :"Griffin", "menu": 0, "oxi": true },
+
+    { "nombre" :"Iguanodon", "menu": 8, "oxi": true },
+
+    { "nombre" :"Jerboa", "menu": 0, "oxi": true },
+
+    { "nombre" :"Kaprosuchus", "menu": 7, "oxi": false },
+    { "nombre" :"Kentrosaurus", "menu": 0, "oxi": true },
+
+    { "nombre" :"Manta", "menu": 0, "oxi": true },
+    { "nombre" :"Mantis", "menu": 7, "oxi": true },
+    { "nombre" :"Megalania", "menu": 7, "oxi": true },
+    { "nombre" :"Megaloceros", "menu": 0, "oxi": true },
+    { "nombre" :"Megalodon", "menu": 7, "oxi": false },
+    { "nombre" :"Megalosaurus", "menu": 10, "oxi": true },
+    { "nombre" :"Megatherium", "menu": 8, "oxi": true },
+    { "nombre" :"Mesopithecus", "menu": 0, "oxi": true },
+    { "nombre" :"Microraptor", "menu": 7, "oxi": true },
+    { "nombre" :"Mosasaurus", "menu": 0, "oxi": true },
+
+    { "nombre" :"Otter", "menu": 7, "oxi": true },
+    { "nombre" :"Oviraptor", "menu": 7, "oxi": true },
+    { "nombre" :"Ovis", "menu": 7, "oxi": true },
+
+    { "nombre" :"Pachycephalosaurus", "menu": 0, "oxi": true },
+    { "nombre" :"Pachyrhinosaurus", "menu": 7, "oxi": true },
+    { "nombre" :"Paraceratherium", "menu": 7, "oxi": true },
+    { "nombre" :"Parasaur", "menu": 8, "oxi": true },
+    { "nombre" :"Pegomastax", "menu": 0, "oxi": true },
+    { "nombre" :"Pelagornis", "menu": 0, "oxi": true },
+    { "nombre" :"Phiomia", "menu": 7, "oxi": true },
+    { "nombre" :"Plesiosaur", "menu": 0, "oxi": true },
+    { "nombre" :"Procoptodon", "menu": 9, "oxi": true },
+    { "nombre" :"Pteranodon", "menu": 7, "oxi": true },
+
+    { "nombre" :"Quetzal", "menu": 0, "oxi": true },
+
+    { "nombre" :"Raptor", "menu": 7, "oxi": true },
+    { "nombre" :"Ravager", "menu": 7, "oxi": true },
+    { "nombre" :"Rex", "menu": 8, "oxi": true },
+    { "nombre" :"Rock Elemental", "menu": 7, "oxi": true },
+
+    { "nombre" :"Sabertooth", "menu": 0, "oxi": true },
+    { "nombre" :"Sarco", "menu": 0, "oxi": true },
+    { "nombre" :"Snow Owl", "menu": 0, "oxi": true },
+    { "nombre" :"Spino", "menu": 7, "oxi": true },
+    { "nombre" :"Stegosaurus", "menu": 7, "oxi": true },
+
+    { "nombre" :"Tapejara", "menu": 8, "oxi": true },
+    { "nombre" :"Terror Bird", "menu": 7, "oxi": true },
+    { "nombre" :"Therizinosaurus", "menu": 8, "oxi": true },
+    { "nombre" :"Thylacoleo", "menu": 0, "oxi": true },
+    { "nombre" :"Titanoboa", "menu": 0, "oxi": true },
+    { "nombre" :"Triceratops", "menu": 7, "oxi": true },
+    { "nombre" :"Troodon", "menu": 8, "oxi": true },
+    { "nombre" :"Tusoteuthis", "menu": 0, "oxi": true },
+
+    { "nombre" :"Velonasaur", "menu": 0, "oxi": true },
+
+    { "nombre" :"Woolly Rhino", "menu": 0, "oxi": true },
+    { "nombre" :"Wyvern", "menu": 0, "oxi": true },
+
+    { "nombre" :"Yutyrannus", "menu": 0, "oxi": true }
+]
