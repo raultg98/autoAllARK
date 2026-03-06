@@ -1,0 +1,22 @@
+# Compiled files
+
+*.class
+
+# Build folders
+
+/bin/
+/build/
+/dist/
+
+# IDE configs
+
+.settings/
+
+# Logs
+
+*.log
+
+# OS files
+
+.DS_Store
+Thumbs.db
