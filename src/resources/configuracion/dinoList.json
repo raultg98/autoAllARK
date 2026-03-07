@@ -5,24 +5,24 @@
     { "nombre" :"Aureliax", "menu": 7, "oxi": true, "saddle": true}, 
     { "nombre" :"Argentavis", "menu": 7, "oxi": true, "saddle": true },
     { "nombre" :"Arthropluera", "menu": 7, "oxi": false, "saddle": true}, 
-    { "nombre" :"Archelon", "menu": 0, "oxi": false}, 
+    { "nombre" :"Archelon", "menu": 0, "oxi": false, "saddle": true}, 
 
     { "nombre" :"Basilisk", "menu": 8, "oxi": false, "saddle": true },
     { "nombre" :"Basilosaurus", "menu": 7, "oxi": false, "saddle": true },
     { "nombre" :"Beelzebufo", "menu": 7, "oxi": false, "saddle": true },
-    { "nombre" :"Brontosaurus", "menu": 0, "oxi": true},
+    { "nombre" :"Brontosaurus", "menu": 0, "oxi": true, "saddle": true},
 
     { "nombre" :"Carno", "menu": 7, "oxi": true, "saddle": true },
     { "nombre" :"Castoroides", "menu": 7, "oxi": true, "saddle": true },
     { "nombre" :"Carbo", "menu": 7, "oxi": false, "saddle": true },
-    { "nombre" :"Chalicotherium", "menu": 0, "oxi": true },
+    { "nombre" :"Chalicotherium", "menu": 0, "oxi": true, "saddle": true },
 
     { "nombre" :"Daeodon", "menu": 8, "oxi": true, "saddle": true },
     { "nombre" :"Deinotherium", "menu": 7, "oxi": true, "saddle": true },
-    { "nombre" :"Deinosuchus", "menu": 0, "oxi": true },
+    { "nombre" :"Deinosuchus", "menu": 0, "oxi": true, "saddle": true },
     { "nombre" :"Desmodus", "menu": 7, "oxi": true, "saddle": true },
     { "nombre" :"Dilophosaur", "menu": 6, "oxi": true, "saddle": false},
-    { "nombre" :"Dimetrodon", "menu": 0, "oxi": false },
+    { "nombre" :"Dimetrodon", "menu": 0, "oxi": false, "saddle": true },
     { "nombre" :"Dimorphodon", "menu": 7, "oxi": true, "saddle": false },
     { "nombre" :"Diplodocus", "menu": 8, "oxi": true, "saddle": true },
     { "nombre" :"Dire Bear", "menu": 7, "oxi": true, "saddle": true },
@@ -36,16 +36,16 @@
 
     { "nombre" :"Featherlight", "menu": 11, "oxi": false, "saddle": false },
 
-    { "nombre" :"Gallimimus", "menu": 0, "oxi": true },
+    { "nombre" :"Gallimimus", "menu": 0, "oxi": true, "saddle": true },
     { "nombre" :"Giganotosaurus", "menu": 7, "oxi": true, "saddle": true },
     { "nombre" :"Gigantopithecus", "menu": 7, "oxi": true, "saddle": false },
     { "nombre" :"Gigantoraptor", "menu": 8, "oxi": true, "saddle": true },
     { "nombre" :"Gigadesmodus", "menu": 7, "oxi": true, "saddle": true },
-    { "nombre" :"Glowbug", "menu": 0, "oxi": true },
+    { "nombre" :"Glowbug", "menu": 0, "oxi": true, "saddle": true },
     { "nombre" :"Griffin", "menu": 8, "oxi": true, "saddle": false },
 
     { "nombre" :"Iguanodon", "menu": 8, "oxi": true, "saddle": true },
-    { "nombre" :"Ichthyosaurus", "menu": 0, "oxi": true },
+    { "nombre" :"Ichthyosaurus", "menu": 0, "oxi": true, "saddle": true },
 
     { "nombre" :"Jerboa", "menu": 7, "oxi": true, "saddle": false },
 
@@ -61,7 +61,7 @@
     { "nombre" :"Megatherium", "menu": 8, "oxi": true, "saddle": true },
     { "nombre" :"Mesopithecus", "menu": 7, "oxi": true, "saddle": false },
     { "nombre" :"Microraptor", "menu": 7, "oxi": true, "saddle": false },
-    { "nombre" :"Mosasaurus", "menu": 0, "oxi": true },
+    { "nombre" :"Mosasaurus", "menu": 0, "oxi": true, "saddle": true },
     { "nombre" :"Maeguana", "menu": 10, "oxi": false, "saddle": true },
 
     { "nombre" :"Otter", "menu": 7, "oxi": true, "saddle": false },
@@ -74,12 +74,12 @@
     { "nombre" :"Paracer", "menu": 7, "oxi": true, "saddle": true },
     { "nombre" :"Parasaur", "menu": 8, "oxi": true, "saddle": true },
     { "nombre" :"Pegomastax", "menu": 9, "oxi": true, "saddle": false },
-    { "nombre" :"Pelagornis", "menu": 0, "oxi": true },
+    { "nombre" :"Pelagornis", "menu": 0, "oxi": true, "saddle": true },
     { "nombre" :"Phiomia", "menu": 7, "oxi": true, "saddle": true },
     { "nombre" :"Plesiosaur", "menu": 7, "oxi": false, "saddle": true },
     { "nombre" :"Procoptodon", "menu": 9, "oxi": true, "saddle": true },
     { "nombre" :"Pteranodon", "menu": 7, "oxi": true, "saddle": true },
-    { "nombre" :"Pyromane", "menu": 10, "oxi": true, "saddle": false },
+    { "nombre" :"Pyromane", "menu": 100, "oxi": true, "saddle": false },
 
 
     { "nombre" :"Quetzal", "menu": 7, "oxi": true, "saddle": true },
@@ -91,12 +91,12 @@
     { "nombre" :"Rhyniognatha", "menu": 8, "oxi": true, "saddle": true },
     
 
-    { "nombre" :"Sabertooth", "menu": 0, "oxi": true },
+    { "nombre" :"Sabertooth", "menu": 0, "oxi": true, "saddle": true },
     { "nombre" :"Sarco", "menu": 7, "oxi": false, "saddle": true },
     { "nombre" :"Snow Owl", "menu": 7, "oxi": true, "saddle": true },
     { "nombre" :"Spino", "menu": 7, "oxi": true, "saddle": true },
     { "nombre" :"Stego", "menu": 7, "oxi": true, "saddle": true },
-    { "nombre" :"Solweyn", "menu": 7, "oxi": true },
+    { "nombre" :"Solweyn", "menu": 7, "oxi": true, "saddle": true },
 
     { "nombre" :"Tapejara", "menu": 8, "oxi": true, "saddle": true },
     { "nombre" :"Terror Bird", "menu": 7, "oxi": true, "saddle": true },
@@ -110,7 +110,7 @@
     { "nombre" :"Velonasaur", "menu": 7, "oxi": true, "saddle": true },
     { "nombre" :"Veilwyn", "menu": 7, "oxi": true, "saddle": false },
 
-    { "nombre" :"Woolly Rhino", "menu": 0, "oxi": true },
+    { "nombre" :"Woolly Rhino", "menu": 0, "oxi": true, "saddle": true },
     { "nombre" :"Wyvern", "menu": 7, "oxi": true, "saddle": false },
 
     { "nombre" :"Xiphactinus", "menu": 0, "oxi": false, "saddle": true },

@@ -98,6 +98,10 @@ public class BotController {
                 System.out.println("DENTRO DEL MENU 10");
                 bot.move(config.getX("inventarioAjustesMenu10"), config.getY("inventarioAjustesMenu10"));
                 break;
+            case 100:
+                System.out.println("DENTRO DEL MENU 10 ESPECIAL");
+                bot.move(config.getX("inventarioAjustesMenu10especial"), config.getY("inventarioAjustesMenu10especial"));
+                break;
             default:
                  break;
         }

@@ -15,5 +15,6 @@
 
     "inventarioAjustesMenu7": { "x": 752, "y": 582},
     "inventarioAjustesMenu8": { "x": 801, "y": 695},
-    "inventarioAjustesMenu10": { "x": 749, "y": 601}
+    "inventarioAjustesMenu10": { "x": 830, "y": 701},
+    "inventarioAjustesMenu10especial": { "x": 749, "y": 601}
 }
